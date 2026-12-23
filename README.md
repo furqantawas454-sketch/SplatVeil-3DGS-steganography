@@ -1,6 +1,6 @@
 # SplatVeil: hiding encrypted messages in 3D Gaussian splatting scenes
 
-Code for the paper *SplatVeil: Hiding Encrypted Messages in 3D Gaussian Splatting Scenes with Exact Recovery after Format Conversion* (Furqan Ahmad).
+Code for the paper *Order-Free Steganography in 3D Gaussian Splatting Scenes: Exact Recovery of Encrypted Messages after Format Conversion* (Furqan Ahmad).
 
 SplatVeil hides a message in the base colours of a finished splat scene. The message can be read again after the scene was converted to SPZ, SOG or compressed PLY, sorted, cropped or thinned out. The receiver needs only the file and the key.
 
