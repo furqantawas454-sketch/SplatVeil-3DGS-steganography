@@ -1,0 +1,107 @@
+{
+ "full": {
+  "PLY": [
+   true,
+   true,
+   true
+  ],
+  "SPZ": [
+   true,
+   true,
+   true
+  ],
+  "SOG": [
+   true,
+   true,
+   true
+  ],
+  "CPLY": [
+   true,
+   true,
+   true
+  ],
+  "chain": [
+   true,
+   true,
+   true
+  ],
+  "chain2": [
+   true,
+   true,
+   true
+  ]
+ },
+ "quiet": {
+  "PLY": [
+   true,
+   true,
+   true
+  ],
+  "SPZ": [
+   true,
+   true,
+   true
+  ],
+  "SOG": [
+   true,
+   true,
+   true
+  ],
+  "CPLY": [
+   true,
+   true,
+   true
+  ],
+  "chain": [
+   true,
+   true,
+   true
+  ],
+  "chain2": [
+   true,
+   true,
+   true
+  ]
+ },
+ "index": {
+  "PLY": [
+   true
+  ],
+  "SPZ": [
+   true
+  ],
+  "SOG": [
+   false
+  ],
+  "CPLY": [
+   false
+  ],
+  "chain": [
+   false
+  ],
+  "chain2": [
+   false
+  ]
+ },
+ "lsb": {
+  "PLY": [
+   true
+  ],
+  "SPZ": [
+   false
+  ],
+  "SOG": [
+   false
+  ],
+  "CPLY": [
+   false
+  ],
+  "chain": [
+   false
+  ],
+  "chain2": [
+   false
+  ]
+ },
+ "spz_model": false
+}

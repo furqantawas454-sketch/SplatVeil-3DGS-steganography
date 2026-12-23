@@ -1,0 +1,7 @@
+numpy
+scipy
+numba
+cryptography
+scikit-learn
+scikit-image
+matplotlib

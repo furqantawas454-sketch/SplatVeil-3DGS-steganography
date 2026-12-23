@@ -1,0 +1,246 @@
+{
+ "load": [
+  {
+   "q": 0.3,
+   "bps": 0.3474585598872917,
+   "bytes": 3946,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": true
+  },
+  {
+   "q": 0.4,
+   "bps": 0.46421731569331015,
+   "bytes": 5272,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": true
+  },
+  {
+   "q": 0.5,
+   "bps": 0.5809760714993286,
+   "bytes": 6598,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": true
+  },
+  {
+   "q": 0.6,
+   "bps": 0.6977348273053471,
+   "bytes": 7924,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": true
+  },
+  {
+   "q": 0.7,
+   "bps": 0.8144935831113654,
+   "bytes": 9250,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": false
+  },
+  {
+   "q": 0.8,
+   "bps": 0.9312523389173839,
+   "bytes": 10576,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": false
+  },
+  {
+   "q": 0.9,
+   "bps": 1.0480991480837387,
+   "bytes": 11903,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": false,
+   "del50": false
+  },
+  {
+   "q": 1.0,
+   "bps": 1.1648579038897573,
+   "bytes": 13229,
+   "direct": true,
+   "spz": false,
+   "sog": true,
+   "cply": true,
+   "del30": false,
+   "del50": false
+  }
+ ],
+ "quiet": [
+  {
+   "v": 20,
+   "margin": 0.7,
+   "bytes": 819,
+   "changed": 0.13537470373713137,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 20,
+   "margin": 1.0,
+   "bytes": 819,
+   "changed": 0.17856487698211784,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 20,
+   "margin": 1.3,
+   "bytes": 819,
+   "changed": 0.22482958005884898,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 40,
+   "margin": 0.7,
+   "bytes": 393,
+   "changed": 0.09006391206404414,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 40,
+   "margin": 1.0,
+   "bytes": 393,
+   "changed": 0.11819329180149837,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 40,
+   "margin": 1.3,
+   "bytes": 393,
+   "changed": 0.15271387794336702,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 80,
+   "margin": 0.7,
+   "bytes": 180,
+   "changed": 0.061409881054585745,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 80,
+   "margin": 1.0,
+   "bytes": 180,
+   "changed": 0.08190430067287442,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 80,
+   "margin": 1.3,
+   "bytes": 180,
+   "changed": 0.10188140679918697,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 160,
+   "margin": 0.7,
+   "bytes": 74,
+   "changed": 0.042126195140922064,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 160,
+   "margin": 1.0,
+   "bytes": 74,
+   "changed": 0.056900815227361116,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 160,
+   "margin": 1.3,
+   "bytes": 74,
+   "changed": 0.0709600017610672,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 320,
+   "margin": 0.7,
+   "bytes": 21,
+   "changed": 0.02873107769975272,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 320,
+   "margin": 1.0,
+   "bytes": 21,
+   "changed": 0.039055334199191376,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 320,
+   "margin": 1.3,
+   "bytes": 21,
+   "changed": 0.04926952399820958,
+   "del50": true,
+   "del70": true
+  }
+ ],
+ "grid": [
+  {
+   "e": -2,
+   "bytes": 6485,
+   "chain": true
+  },
+  {
+   "e": -1,
+   "bytes": 6485,
+   "chain": true
+  },
+  {
+   "e": 0,
+   "bytes": 6485,
+   "chain": true
+  },
+  {
+   "e": 1,
+   "bytes": 3226,
+   "chain": true
+  },
+  {
+   "e": 2,
+   "bytes": 1120,
+   "chain": true
+  },
+  {
+   "e": 3,
+   "bytes": 256,
+   "chain": true
+  }
+ ]
+}

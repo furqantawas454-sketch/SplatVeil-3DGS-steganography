@@ -1,0 +1,270 @@
+{
+ "load": [
+  {
+   "q": 0.3,
+   "bps": 0.3980660257325331,
+   "bytes": 8017,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": true
+  },
+  {
+   "q": 0.4,
+   "bps": 0.531284330215555,
+   "bytes": 10700,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": true
+  },
+  {
+   "q": 0.5,
+   "bps": 0.6645522874397185,
+   "bytes": 13384,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": true
+  },
+  {
+   "q": 0.6,
+   "bps": 0.7977705919227404,
+   "bytes": 16067,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": false
+  },
+  {
+   "q": 0.7,
+   "bps": 0.9309888964057622,
+   "bytes": 18750,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": true,
+   "del50": false
+  },
+  {
+   "q": 0.8,
+   "bps": 1.0642072008887842,
+   "bytes": 21433,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": false,
+   "del50": false
+  },
+  {
+   "q": 0.9,
+   "bps": 1.1974751581129475,
+   "bytes": 24117,
+   "direct": true,
+   "spz": true,
+   "sog": true,
+   "cply": true,
+   "del30": false,
+   "del50": false
+  },
+  {
+   "q": 1.0,
+   "bps": 1.3306934625959694,
+   "bytes": 26800,
+   "direct": true,
+   "spz": false,
+   "sog": true,
+   "cply": true,
+   "del30": false,
+   "del50": false
+  }
+ ],
+ "quiet": [
+  {
+   "v": 20,
+   "margin": 0.7,
+   "bytes": 1478,
+   "changed": 0.1347678837794839,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 20,
+   "margin": 1.0,
+   "bytes": 1478,
+   "changed": 0.17677203392109767,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 20,
+   "margin": 1.3,
+   "bytes": 1478,
+   "changed": 0.22372076953473313,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 40,
+   "margin": 0.7,
+   "bytes": 723,
+   "changed": 0.08899633190374816,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 40,
+   "margin": 1.0,
+   "bytes": 723,
+   "changed": 0.11909830622086781,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 40,
+   "margin": 1.3,
+   "bytes": 723,
+   "changed": 0.14992024528454123,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 80,
+   "margin": 0.7,
+   "bytes": 345,
+   "changed": 0.06031152957337951,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 80,
+   "margin": 1.0,
+   "bytes": 345,
+   "changed": 0.08046019815581444,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 80,
+   "margin": 1.3,
+   "bytes": 345,
+   "changed": 0.10183777208150498,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 160,
+   "margin": 0.7,
+   "bytes": 156,
+   "changed": 0.04056628951272041,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 160,
+   "margin": 1.0,
+   "bytes": 156,
+   "changed": 0.05471318300965953,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 160,
+   "margin": 1.3,
+   "bytes": 156,
+   "changed": 0.07000415841707061,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 320,
+   "margin": 0.7,
+   "bytes": 62,
+   "changed": 0.029011682876217786,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 320,
+   "margin": 1.0,
+   "bytes": 62,
+   "changed": 0.04033871444915456,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 320,
+   "margin": 1.3,
+   "bytes": 62,
+   "changed": 0.048653479726165134,
+   "del50": true,
+   "del70": true
+  },
+  {
+   "v": 640,
+   "margin": 0.7,
+   "bytes": 15,
+   "changed": 0.02053554619049688,
+   "del50": false,
+   "del70": false
+  },
+  {
+   "v": 640,
+   "margin": 1.0,
+   "bytes": 15,
+   "changed": 0.027027642094766394,
+   "del50": true,
+   "del70": false
+  },
+  {
+   "v": 640,
+   "margin": 1.3,
+   "bytes": 15,
+   "changed": 0.033093551970903495,
+   "del50": true,
+   "del70": true
+  }
+ ],
+ "grid": [
+  {
+   "e": -2,
+   "bytes": 13001,
+   "chain": true
+  },
+  {
+   "e": -1,
+   "bytes": 13001,
+   "chain": true
+  },
+  {
+   "e": 0,
+   "bytes": 13001,
+   "chain": true
+  },
+  {
+   "e": 1,
+   "bytes": 9184,
+   "chain": true
+  },
+  {
+   "e": 2,
+   "bytes": 4576,
+   "chain": true
+  },
+  {
+   "e": 3,
+   "bytes": 2272,
+   "chain": true
+  }
+ ]
+}
