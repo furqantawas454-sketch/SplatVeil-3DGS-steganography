@@ -2,7 +2,7 @@
 
 Code for the paper *Order-Free Steganography in 3D Gaussian Splatting Scenes: Exact Recovery of Encrypted Messages after Format Conversion* (Furqan Ahmad).
 
-SplatVeil hides a message in the base colours of a finished splat scene. The message can be read again after the scene was converted to SPZ, SOG or compressed PLY, sorted, cropped or thinned out. The receiver needs only the file and the key.
+SplatVeil hides a message in the base colours of a finished splat scene. The message can be read again after the scene was converted to SPZ, SOG (Spatially Ordered Gaussians) or compressed PLY (Polygon File Format), sorted, cropped or thinned out. The receiver needs only the file and the key.
 
 * AES-256-GCM protects the message; a wrong or changed message is never returned
 * The place of each bit follows from the key and the position of the splat, not from its row in the file
